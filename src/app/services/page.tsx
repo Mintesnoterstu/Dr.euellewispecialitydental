@@ -9,7 +9,6 @@ import {
   Sparkles,
   type LucideIcon,
 } from "lucide-react";
-import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { services } from "@/lib/services";
 
