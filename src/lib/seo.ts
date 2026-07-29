@@ -32,7 +32,7 @@ export const defaultMetadata = {
     description: clinic.description,
     images: [
       {
-        url: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
+        url: "/images/dr-in-office.jpg",
         width: 1200,
         height: 630,
         alt: clinic.name,
@@ -60,8 +60,8 @@ export function localBusinessJsonLd() {
     url: siteUrl,
     telephone: clinic.phones,
     email: clinic.email,
-    image:
-      "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
+    image: `${siteUrl}/images/dr-in-office.jpg`,
+    logo: `${siteUrl}/images/logo.jpg`,
     priceRange: "$$",
     openingHours: "Mo-Su",
     paymentAccepted: clinic.paymentMethods.join(", "),

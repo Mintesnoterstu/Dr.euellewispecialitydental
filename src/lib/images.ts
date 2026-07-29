@@ -1,0 +1,26 @@
+/** Local clinic images in /public/images (URL-safe filenames). */
+export const images = {
+  logo: "/images/logo.jpg",
+  hero: "/images/dr-in-office.jpg",
+  drPortrait: "/images/dr-euel-lewi.jpg",
+  drInOffice: "/images/dr-in-office.jpg",
+  dentalRoom: "/images/dental-room.jpg",
+  clearAligners: "/images/clear-aligners.jpg",
+  promoFlyer: "/images/promo-flyer.jpg",
+  beforeAfter: {
+    braces: "/images/before-after-braces.jpg",
+    invisalign: "/images/before-after-invisalign.jpg",
+    restoration: "/images/before-after-restoration.jpg",
+    implantUrael: "/images/before-after-implant-urael.jpg",
+    ba01: "/images/before-after-01.jpg",
+    ba02: "/images/before-after-02.jpg",
+    ba03: "/images/before-after-03.jpg",
+    ba04: "/images/before-after-04.jpg",
+    ba05: "/images/before-after-05.jpg",
+    ba06: "/images/before-after-06.jpg",
+    ba07: "/images/before-after-07.jpg",
+    ba08: "/images/before-after-08.jpg",
+    ba09: "/images/before-after-09.jpg",
+    ba10: "/images/before-after-10.jpg",
+  },
+} as const;

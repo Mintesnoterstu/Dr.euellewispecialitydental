@@ -5,6 +5,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { team, whyChooseUs } from "@/lib/content";
 import { clinic } from "@/lib/clinic";
+import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "About",
@@ -35,11 +36,12 @@ export default function AboutPage() {
           <FadeIn>
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-lift">
               <Image
-                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=1000&q=80"
+                src={images.drPortrait}
                 alt="Dr. Euel Lewi"
                 fill
-                className="object-cover"
+                className="object-cover object-top"
                 sizes="(max-width: 1024px) 100vw, 50vw"
+                priority
               />
             </div>
           </FadeIn>
@@ -72,20 +74,20 @@ export default function AboutPage() {
       <section className="section-padding bg-section-fade">
         <div className="container-narrow">
           <SectionHeading
-            eyebrow="Our Team"
-            title="People Behind Your Smile"
-            description="A dedicated clinical team focused on comfort, clarity, and lasting results."
+            eyebrow="Our Clinic"
+            title="People & Place Behind Your Smile"
+            description="Meet Dr. Euel Lewi and see the modern treatment environment at Lewi Speciality Dental."
           />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {team.map((member, index) => (
-              <FadeIn key={member.name} delay={index * 0.08}>
+              <FadeIn key={`${member.name}-${member.role}`} delay={index * 0.08}>
                 <article className="overflow-hidden rounded-2xl border border-primary/10 bg-white shadow-soft">
                   <div className="relative aspect-[4/3]">
                     <Image
                       src={member.image}
                       alt={member.name}
                       fill
-                      className="object-cover"
+                      className="object-cover object-top"
                       sizes="(max-width: 1024px) 100vw, 33vw"
                     />
                   </div>
@@ -135,6 +137,15 @@ export default function AboutPage() {
               title="Modern Equipment, Comfortable Care"
               description="We invest in tools and techniques that support precise diagnostics and smoother treatment experiences."
             />
+            <div className="relative mt-6 aspect-[4/3] overflow-hidden rounded-2xl shadow-soft">
+              <Image
+                src={images.dentalRoom}
+                alt="Modern dental treatment room at Lewi Speciality Dental"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+            </div>
           </FadeIn>
           <FadeIn delay={0.1}>
             <ul className="space-y-4 text-ink/80">

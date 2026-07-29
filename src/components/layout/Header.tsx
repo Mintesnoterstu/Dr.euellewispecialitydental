@@ -1,10 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
 import { clinic } from "@/lib/clinic";
+import { images } from "@/lib/images";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -56,12 +58,22 @@ export function Header() {
       </div>
 
       <div className="container-narrow flex items-center justify-between gap-4 py-3">
-        <Link href="/" className="group min-w-0">
-          <span className="block font-display text-lg font-bold leading-tight text-primary transition group-hover:text-primary-dark sm:text-xl">
-            Lewi Speciality Dental
-          </span>
-          <span className="block text-xs text-accent/80 sm:text-sm">
-            Dr. Euel Lewi Speciality Dental
+        <Link href="/" className="group flex min-w-0 items-center gap-3">
+          <Image
+            src={images.logo}
+            alt="Lewi Dental Clinic logo"
+            width={56}
+            height={56}
+            className="h-12 w-12 shrink-0 object-contain sm:h-14 sm:w-14"
+            priority
+          />
+          <span className="min-w-0">
+            <span className="block font-display text-lg font-bold leading-tight text-primary transition group-hover:text-primary-dark sm:text-xl">
+              Lewi Speciality Dental
+            </span>
+            <span className="block text-xs text-accent/80 sm:text-sm">
+              Dr. Euel Lewi Speciality Dental
+            </span>
           </span>
         </Link>
 

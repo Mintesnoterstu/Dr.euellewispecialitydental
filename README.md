@@ -68,7 +68,8 @@ Vercel → Project → **Settings** → **Domains** → add e.g. `lewispeciality
 | Testimonials, team, gallery, blog list | `src/lib/content.ts` |
 | Brand colors | `tailwind.config.js` |
 | Hero / page copy | Components under `src/components/` and `src/app/` |
-| Placeholder images | Unsplash URLs in lib files — replace with Cloudinary or `/public/images/` |
+| Image paths map | `src/lib/images.ts` |
+| Image files | `public/images/` |
 | Sample MDX drafts | `content/blog/` |
 
 ### Adding a service
@@ -79,9 +80,15 @@ Vercel → Project → **Settings** → **Domains** → add e.g. `lewispeciality
 
 ### Images
 
-- Prefer Next.js `<Image>` (already used).
-- For Cloudinary: upload assets, then set `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME` and point `src` URLs to `res.cloudinary.com`.
-- `images.unsplash.com` and `res.cloudinary.com` are allowed in `next.config.mjs`.
+Clinic photos live in `public/images/` and are mapped in `src/lib/images.ts`. The site uses:
+- `logo.jpg` — header & footer
+- `dr-in-office.jpg` — homepage hero
+- `dr-euel-lewi.jpg` — About / team
+- `dental-room.jpg` — facility & consultations
+- `before-after-*.jpg` — gallery and services
+- `clear-aligners.jpg` — orthodontics / gallery
+
+Add new files to `public/images/`, then register them in `src/lib/images.ts` and reference from `content.ts` / `services.ts`.
 
 ## Scripts
 

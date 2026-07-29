@@ -31,7 +31,9 @@ const social = [
 ];
 
 export function HomePage() {
-  const beforeAfter = galleryItems.filter((item) => item.category === "before-after").slice(0, 3);
+  const beforeAfter = galleryItems
+    .filter((item) => item.category === "before-after")
+    .slice(0, 6);
 
   return (
     <>
@@ -139,7 +141,7 @@ export function HomePage() {
             title="Before & After Gallery"
             description="See the difference specialist care can make."
           />
-          <div className="grid gap-4 sm:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {beforeAfter.map((item, index) => (
               <FadeIn key={item.id} delay={index * 0.08}>
                 <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">

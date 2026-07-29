@@ -5,16 +5,17 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Phone } from "lucide-react";
 import { clinic } from "@/lib/clinic";
+import { images } from "@/lib/images";
 
 export function HeroSection() {
   return (
     <section className="relative min-h-[88vh] overflow-hidden">
       <Image
-        src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=2000&q=80"
-        alt="Modern dental clinic treatment room"
+        src={images.hero}
+        alt="Dr. Euel Lewi at Lewi Speciality Dental Clinic"
         fill
         priority
-        className="object-cover"
+        className="object-cover object-[center_20%]"
         sizes="100vw"
       />
       <div className="absolute inset-0 bg-hero-overlay" />

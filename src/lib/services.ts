@@ -1,3 +1,5 @@
+import { images } from "./images";
+
 export const services = [
   {
     slug: "orthodontics",
@@ -13,8 +15,7 @@ export const services = [
       "Regular progress monitoring",
     ],
     icon: "Smile",
-    image:
-      "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80",
+    image: images.beforeAfter.braces,
   },
   {
     slug: "cosmetic-dentistry",
@@ -30,8 +31,7 @@ export const services = [
       "Minimally invasive techniques when possible",
     ],
     icon: "Sparkles",
-    image:
-      "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80",
+    image: images.beforeAfter.restoration,
   },
   {
     slug: "general-oral-health",
@@ -47,8 +47,7 @@ export const services = [
       "Personalized home-care guidance",
     ],
     icon: "Shield",
-    image:
-      "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=80",
+    image: images.beforeAfter.implantUrael,
   },
   {
     slug: "consultations",
@@ -64,8 +63,7 @@ export const services = [
       "No-pressure guidance on next steps",
     ],
     icon: "CalendarDays",
-    image:
-      "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
+    image: images.dentalRoom,
   },
 ] as const;
 

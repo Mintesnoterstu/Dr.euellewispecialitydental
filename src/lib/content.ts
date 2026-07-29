@@ -1,3 +1,5 @@
+import { images } from "./images";
+
 export const testimonials = [
   {
     id: 1,
@@ -46,22 +48,19 @@ export const team = [
     name: "Dr. Euel Lewi",
     role: "Founder & Lead Dentist",
     bio: "Specialist in orthodontics and cosmetic dentistry with a passion for transforming smiles across Addis Ababa.",
-    image:
-      "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    image: images.drPortrait,
   },
   {
-    name: "Clinical Assistant",
-    role: "Patient Care",
-    bio: "Dedicated to making every visit comfortable, organized, and welcoming from check-in to follow-up.",
-    image:
-      "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    name: "Clinic Care",
+    role: "Treatment Room",
+    bio: "Modern chairs and equipment for comfortable orthodontic and cosmetic procedures at both branches.",
+    image: images.dentalRoom,
   },
   {
-    name: "Hygiene Specialist",
-    role: "Preventive Care",
-    bio: "Focused on cleanings, gum health, and helping patients build lasting oral hygiene habits.",
-    image:
-      "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80",
+    name: "Dr. Euel Lewi",
+    role: "In Clinic",
+    bio: "Welcoming patients every day with clear guidance and specialist attention from consultation to smile results.",
+    image: images.drInOffice,
   },
 ] as const;
 
@@ -69,58 +68,122 @@ export const galleryItems = [
   {
     id: 1,
     category: "before-after" as const,
-    title: "Smile Alignment",
-    image:
-      "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1000&q=80",
+    title: "Braces Alignment",
+    image: images.beforeAfter.braces,
   },
   {
     id: 2,
     category: "before-after" as const,
-    title: "Cosmetic Enhancement",
-    image:
-      "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1000&q=80",
+    title: "Invisalign Smile",
+    image: images.beforeAfter.invisalign,
   },
   {
     id: 3,
-    category: "facility" as const,
-    title: "Treatment Room",
-    image:
-      "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80",
+    category: "before-after" as const,
+    title: "Smile Restoration",
+    image: images.beforeAfter.restoration,
   },
   {
     id: 4,
-    category: "facility" as const,
-    title: "Modern Clinic Interior",
-    image:
-      "https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1000&q=80",
+    category: "before-after" as const,
+    title: "Implant — Urael",
+    image: images.beforeAfter.implantUrael,
   },
   {
     id: 5,
-    category: "team" as const,
-    title: "Care Team",
-    image:
-      "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=1000&q=80",
+    category: "before-after" as const,
+    title: "Treatment Result 1",
+    image: images.beforeAfter.ba01,
   },
   {
     id: 6,
-    category: "team" as const,
-    title: "Patient Consultation",
-    image:
-      "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1000&q=80",
+    category: "before-after" as const,
+    title: "Treatment Result 2",
+    image: images.beforeAfter.ba02,
   },
   {
     id: 7,
     category: "before-after" as const,
-    title: "Whitening Result",
-    image:
-      "https://images.unsplash.com/photo-1600170311833-c2cf5280ce49?auto=format&fit=crop&w=1000&q=80",
+    title: "Treatment Result 3",
+    image: images.beforeAfter.ba03,
   },
   {
     id: 8,
+    category: "before-after" as const,
+    title: "Treatment Result 4",
+    image: images.beforeAfter.ba04,
+  },
+  {
+    id: 9,
+    category: "before-after" as const,
+    title: "Treatment Result 5",
+    image: images.beforeAfter.ba05,
+  },
+  {
+    id: 10,
+    category: "before-after" as const,
+    title: "Treatment Result 6",
+    image: images.beforeAfter.ba06,
+  },
+  {
+    id: 11,
+    category: "before-after" as const,
+    title: "Treatment Result 7",
+    image: images.beforeAfter.ba07,
+  },
+  {
+    id: 12,
+    category: "before-after" as const,
+    title: "Treatment Result 8",
+    image: images.beforeAfter.ba08,
+  },
+  {
+    id: 13,
+    category: "before-after" as const,
+    title: "Treatment Result 9",
+    image: images.beforeAfter.ba09,
+  },
+  {
+    id: 14,
+    category: "before-after" as const,
+    title: "Treatment Result 10",
+    image: images.beforeAfter.ba10,
+  },
+  {
+    id: 15,
     category: "facility" as const,
-    title: "Reception Area",
-    image:
-      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80",
+    title: "Treatment Room",
+    image: images.dentalRoom,
+  },
+  {
+    id: 16,
+    category: "facility" as const,
+    title: "Clinic Interior",
+    image: images.drInOffice,
+  },
+  {
+    id: 17,
+    category: "facility" as const,
+    title: "Clear Aligners",
+    image: images.clearAligners,
+  },
+  {
+    id: 18,
+    category: "team" as const,
+    title: "Dr. Euel Lewi",
+    image: images.drPortrait,
+  },
+  {
+    id: 19,
+    category: "team" as const,
+    title: "Dr. Euel in Clinic",
+    image: images.drInOffice,
+  },
+  {
+    id: 20,
+    category: "team" as const,
+    title: "At the Chair",
+    image: images.dentalRoom,
   },
 ];
 

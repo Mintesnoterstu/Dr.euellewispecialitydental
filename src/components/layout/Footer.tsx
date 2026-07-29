@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   Clock,
@@ -8,6 +9,7 @@ import {
   Send,
 } from "lucide-react";
 import { clinic, locations } from "@/lib/clinic";
+import { images } from "@/lib/images";
 
 function TikTokIcon({ className }: { className?: string }) {
   return (
@@ -29,9 +31,18 @@ export function Footer() {
     <footer className="bg-accent text-white">
       <div className="container-narrow section-padding grid gap-10 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <h2 className="font-display text-2xl font-bold text-white">
-            {clinic.name}
-          </h2>
+          <div className="mb-4 flex items-center gap-3">
+            <Image
+              src={images.logo}
+              alt="Lewi Dental Clinic logo"
+              width={52}
+              height={52}
+              className="h-12 w-12 rounded-lg bg-white object-contain p-1"
+            />
+            <h2 className="font-display text-xl font-bold text-white sm:text-2xl">
+              {clinic.name}
+            </h2>
+          </div>
           <p className="mt-2 text-sm text-white/70">{clinic.tagline}</p>
           <p className="mt-4 text-sm leading-relaxed text-white/80">
             {clinic.headline}
